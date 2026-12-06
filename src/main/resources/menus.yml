@@ -1,0 +1,4 @@
+# Menu layouts are filled in during the GUI stage.
+main:
+  title: "<dark_gray>Practice"
+  rows: 3
