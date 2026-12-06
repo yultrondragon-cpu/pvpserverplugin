@@ -1,0 +1,13 @@
+name: PracticePlugin
+version: '${version}'
+main: dev.practice.plugin.PracticePlugin
+api-version: '26.2'
+description: Custom PvP practice plugin with queues, duels and personal kits.
+authors: [ You ]
+permissions:
+  practice.use:
+    description: Use queues, duels and personal kits
+    default: true
+  practice.admin:
+    description: Reload config and manage arenas
+    default: op

@@ -1,0 +1,4 @@
+# MiniMessage format. Placeholders use <name> style.
+prefix: "<gray>[<aqua>Practice</aqua>]</gray> "
+reloaded: "<green>Configuration reloaded."
+no-permission: "<red>You do not have permission."
